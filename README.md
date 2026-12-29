@@ -1,2 +1,2 @@
 # isha_devOps
-author - Isha More
+author - Isha (smart)
